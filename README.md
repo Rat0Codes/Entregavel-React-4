@@ -22,6 +22,4 @@ Sem o array, o efeito roda depois de toda renderização. Isso pode causar traba
 ### Como funciona o fluxo de dados no lifting state up?
 O estado vai para o componente pai, que passa os dados e funções para os filhos por props. O filho chama a função recebida; o pai atualiza o estado e os componentes irmãos recebem os dados novos. Assim existe uma única fonte de verdade.
 
-## Link do GitHub
-Será adicionado manualmente após a criação do repositório.
 # Entregavel-React-4
